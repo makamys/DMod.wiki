@@ -10,6 +10,8 @@ For reference, a regular vanilla mob drops 5 EXP.
 
 Foxes are born with the average of their parents' EXP minus a small random penalty.
 
+There is no way to check how much EXP a fox has in-game. However, the abilities marked in **bold** below can be used as indicators for how far along the progression a fox is.
+
 ## Fox abilities
 
 | Name | Description | Required EXP |
